@@ -6,8 +6,8 @@ I passi per installare il sistema operativo sono i seguenti:
 4. Una volta terminato il caricamento, il sistema operativo sarà installato sulla SD e sarà pronta per essere usata.
 
 ##  Creazione interfaccia a linea di comando e grafica in remoto
-1. Per installare l'interfaccia a remoto usare il comando $sudo apt-get install tightvncserver
-2. Per far partire il server VNC usiamo il comando $vncserver :1 
+1. Per installare l'interfaccia a remoto usare il comando `$sudo apt-get install tightvncserver`
+2. Per far partire il server VNC usiamo il comando `$vncserver :1` 
 
 ## Creazione prototipo   
 #### Requisiti:
