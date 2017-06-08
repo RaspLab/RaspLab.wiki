@@ -36,4 +36,14 @@ I passi per testare la matrice sono:
 ## Creazione sito 
 1. Usando come documentazione il [sito](http://flask.pocoo.org/) abbiamo creato il sito da dove pilotiamo la matrice
 2. Importare la librerie Flask, render_template, request, flash, redirect e url_for da flask (from flask import Flask, render_template, request, flash, redirect, url_for)
-3.
+
+## Come installare il programma su un raspberry
+1. Scaricare il file install.sh dal [link](https://github.com/RaspLab/RaspLab)
+2. Spostarlo nella home del raspberry e avviarlo con il terminale
+3. Usare il comando $sudo sh install.sh
+
+## Funzionamento install.sh  
+1. Clona il programma da github
+2. Installa pip3 
+3. Modifica il file autostart aggiungendo la riga @python3 (percorso del sito)
+
