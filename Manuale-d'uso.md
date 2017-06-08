@@ -30,7 +30,7 @@ I passi per testare la matrice sono:
 1. Collegare la matrice ad un generatore di tensione a 5V (non maggiore)
 2. Collegare il prototipo alla matrice con il cavo PATA
 3. Scaricare un programma di esempio dal [sito](https://github.com/hzeller/rpi-rgb-led-matrix/tree/master/examples-api-use) e provarlo dal terminale linux
-4. Per eseguire il programma usare il comando $sudo ./demo -D 0 --led-no-hardware-pulse
+4. Per eseguire il programma usare il comando `$sudo ./demo -D 0 --led-no-hardware-pulse`
 5. Infine verificare sulla matrice venga visualizzato un quadrato, in caso ci fossero degli errori, ripetere l'operazioni
 
 ## Creazione sito 
@@ -40,7 +40,7 @@ I passi per testare la matrice sono:
 ## Come installare il programma su un raspberry
 1. Scaricare il file install.sh dal [link](https://github.com/RaspLab/RaspLab)
 2. Spostarlo nella home del raspberry e avviarlo con il terminale
-3. Usare il comando $sudo sh install.sh
+3. Usare il comando `$sudo sh install.sh`
 
 ## Funzionamento install.sh  
 1. Clona il programma da github 
