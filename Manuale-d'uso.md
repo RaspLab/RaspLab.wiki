@@ -35,4 +35,5 @@ I passi per testare la matrice sono:
 
 ## Creazione sito 
 1. Usando come documentazione il [sito](http://flask.pocoo.org/) abbiamo creato il sito da dove pilotiamo la matrice
-2. Importare la librerie flask, request, pillow, xcfbcdpsuti,
+2. Importare la librerie Flask, render_template, request, flash, redirect e url_for da flask (from flask import Flask, render_template, request, flash, redirect, url_for)
+3.
