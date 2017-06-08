@@ -43,7 +43,9 @@ I passi per testare la matrice sono:
 3. Usare il comando $sudo sh install.sh
 
 ## Funzionamento install.sh  
-1. Clona il programma da github
-2. Installa pip3 
-3. Modifica il file autostart aggiungendo la riga @python3 (percorso del sito)
+1. Clona il programma da github 
+2. Installa le librerie necessarie
+3. Fa in modo che il sistema si sposti nella cartella ~/RaspLab/python ad ogni avvio
+4. Modifica il file autostart aggiungendo la riga @python3 (percorso del sito)
+5. Riavvia il Raspberry
 
